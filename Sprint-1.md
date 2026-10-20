@@ -56,6 +56,8 @@
 <details>
 <summary>📷 Vis /books-siden</summary>
 (indsæt screenshot her)
+
+<img width="2204" height="524" alt="Skærmbillede 2026-10-20 143338" src="https://github.com/user-attachments/assets/3c0b9514-7ee7-4250-b9b1-b8ae5a749da0" />
 </details>
 
 <details>
