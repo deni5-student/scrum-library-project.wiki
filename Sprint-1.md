@@ -11,41 +11,63 @@
 
 **Branch:** `feature/TS1-architecture`
 
----
 <details>
 <summary>📷 Vis board ved sprint start</summary>
 <img width="100%" alt="Sprint 1 – board ved sprint start" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" />
 </details>
+
+---
+
 ## Daily Scrum
 
 ### 20-10-2026
 - **I går:** Kravspec og sprintplan
-- **I dag:** Board sat op, 0.1.1 færdig, starter 0.1.2
-- **Forhindringer:** Auto-close workflow lukkede TS1 ved fejl → rettet til Status: Done
-
-### 21-10-2026
-- **I går:**
-- **I dag:**
+- **I dag:** Board, workflows, branch og wiki sat op. 0.1.1–0.1.6 implementeret
 - **Forhindringer:**
+  - Auto-close workflow lukkede TS1 ved fejl, fordi den gamle Done-kolonne var omdøbt til Sprint Backlog → rettet til Status: Done
+  - `library.db` blev ikke ignoreret af Git → `*.db` tilføjet i `.gitignore`
 
 ---
 
-## Sprint Review – (dato)
+## Sprint Review – 20-10-2026
 
 - 🎯 **Product Owner:** Er sprint goal nået?
-- 👨‍💻 **Developer:** (demo + screenshot)
+- 👨‍💻 **Developer:** Ja. Siden `/books` viser bøger, der hentes fra SQLite gennem `IBookRepository` → `BookRepository`. Komponenten kender ikke til SQL.
 
-**Færdige tasks:**
+**Færdige tasks:** 6/6
+- 0.1.1 Blazor-projekt + mappestruktur (#12)
+- 0.1.2 Models: Book, Loan, User (#13)
+- 0.1.3 Connection string + SQLite-pakke (#14)
+- 0.1.4 DbInitializer: tabeller + seed af testbøger (#15)
+- 0.1.5 IBookRepository + BookRepository.GetAllBooks() (#16)
+- 0.1.6 DI-registrering + testside /books (#17)
 
-**Ikke nået:**
+**Ikke nået:** –
+
+**Leveret via:** PR #18 → merget til `main`, tag `v0.1.0`
+
+<details>
+<summary>📷 Vis board ved sprint slut</summary>
+(indsæt screenshot her)
+</details>
+
+<details>
+<summary>📷 Vis /books-siden</summary>
+(indsæt screenshot her)
+</details>
+
+<details>
+<summary>📷 Vis Insights</summary>
+(indsæt screenshot her)
+</details>
 
 ---
 
-## Sprint Retrospective – (dato)
+## Sprint Retrospective – 20-10-2026
 
 - 🧭 **Scrum Master:** Hvad gik godt?
-- 👨‍💻 **Developer:**
+- 👨‍💻 **Developer:** Lagdelingen er tydelig, og hver task fik sit eget commit med issue-nummer, så man kan følge hele vejen fra story til kode. WIP-limit på 1 holdt fokus på én ting ad gangen.
 - 🧭 **Scrum Master:** Hvad var svært?
-- 👨‍💻 **Developer:**
+- 👨‍💻 **Developer:** Opsætningen af board, workflows og wiki tog lang tid. I koden drillede citationstegn i verbatim strings, felter vs. properties, og filer der ikke var gemt før test.
 - 🧭 **Scrum Master:** Hvad ændrer vi i næste sprint?
-- 👨‍💻 **Developer:**
+- 👨‍💻 **Developer:** Gem alt (Ctrl+Shift+S) før test. Tjek Error List for 0 errors og 0 warnings før commit. Feature branch oprettes ved sprint start.
