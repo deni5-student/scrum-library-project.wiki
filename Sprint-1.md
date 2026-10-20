@@ -12,8 +12,9 @@
 **Branch:** `feature/TS1-architecture`
 
 ---
-| <img width="100%" alt="Sprint 1 – board ved sprint start" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" /> |
-|---|
+<a href="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2">
+  <img width="50%" alt="Sprint 1 – board ved sprint start" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" />
+</a>
 
 ## Daily Scrum
 
