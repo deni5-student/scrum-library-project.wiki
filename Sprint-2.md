@@ -14,6 +14,8 @@
 <details>
 <summary>📷 Vis board ved sprint start</summary>
 (indsæt screenshot her)
+<img width="2559" height="1267" alt="Skærmbillede 2026-10-20 151153" src="https://github.com/user-attachments/assets/6e81b50a-2177-439d-89b9-46d133314cd1" />
+
 </details>
 
 ---
