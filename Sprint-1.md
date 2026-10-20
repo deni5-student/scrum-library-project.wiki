@@ -13,10 +13,9 @@
 
 ---
 <details>
-<summary><img width="40%" alt="Sprint 1 – board ved sprint start" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" /></summary>
+<summary>📷 Vis board ved sprint start</summary>
 <img width="100%" alt="Sprint 1 – board ved sprint start" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" />
 </details>
-
 ## Daily Scrum
 
 ### 20-10-2026
