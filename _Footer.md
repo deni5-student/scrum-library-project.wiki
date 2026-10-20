@@ -26,14 +26,19 @@
 
 ## Sprint Review – (dato)
 **🎯 Product Owner:** Er sprint goal nået?
+<br>
 **👨‍💻 Developer:** (demo + screenshot)
+<br>
 **Færdige tasks:**
+<br>
 **Ikke nået:**
 
 ## Sprint Retrospective – (dato)
 **🧭 Scrum Master:** Hvad gik godt?
+<br>
 **👨‍💻 Developer:**
+<br>
 **🧭 Scrum Master:** Hvad var svært?
-**👨‍💻 Developer:**
-**🧭 Scrum Master:** Hvad ændrer vi i næste sprint?
-**👨‍💻 Developer:**
+<br>**👨‍💻 Developer:**
+<br>**🧭 Scrum Master:** Hvad ændrer vi i næste sprint?
+<br>**👨‍💻 Developer:**
