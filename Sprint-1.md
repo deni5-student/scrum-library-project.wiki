@@ -63,6 +63,8 @@
 <details>
 <summary>📷 Vis Insights</summary>
 (indsæt screenshot her)
+<img width="1264" height="956" alt="Skærmbillede 2026-10-20 145011" src="https://github.com/user-attachments/assets/62fa3ebb-19d8-4f25-869c-a746c8f310a5" />
+
 </details>
 
 ---
