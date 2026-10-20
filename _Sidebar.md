@@ -1,5 +1,9 @@
-[[Sprint 1]]
-[[Sprint 2]]
-[[Sprint 3]]
-[[Sprint 4]]
-[[Sprint 5]]
+# Skolebibliotek – SCRUM-dokumentation
+
+Blazor-webapp til udlån af bøger. Solo-projekt med SCRUM.
+
+- [[Sprint 1]] – Lagdelt arkitektur
+- [[Sprint 2]] – Login og roller
+- [[Sprint 3]] – Bibliotekar administrerer bøger
+- [[Sprint 4]] – Udlån og aflevering
+- [[Sprint 5]] – Søgning og release
