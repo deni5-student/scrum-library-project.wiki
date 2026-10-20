@@ -12,7 +12,7 @@
 **Branch:** `feature/TS1-architecture`
 
 ---
-<img width="2556" height="1387" alt="Skærmbillede 2026-10-20 120800" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" />
+![Sprint 1 – board ved sprint start]<img width="2556" height="1387" alt="Skærmbillede 2026-10-20 120800" src="https://github.com/user-attachments/assets/51dc43e9-1bda-4de7-b356-fa6d7dd2ffb2" />
 
 
 ## Daily Scrum
