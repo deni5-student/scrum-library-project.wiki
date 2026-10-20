@@ -2,8 +2,11 @@
 
 ## Sprint Planning – 20-10-2026
 **🎯 Product Owner:** Hvad er værdien i dette sprint?
+<br>
 **👨‍💻 Developer:** Et fundament med lag og DI, så alle stories kan bygges ovenpå uden at blande SQL ind i UI'et.
+<br>
 **🧭 Scrum Master:** Er sprintet realistisk? Er tasks små nok?
+<br>
 **👨‍💻 Developer:** Ja, 6 tasks på 15–60 minutter hver.
 
 **Sprint goal:** Projektet har en lagdelt struktur, og bøger kan hentes fra databasen gennem et repository.
