@@ -49,7 +49,7 @@
 <details>
 <summary>📷 Vis board ved sprint slut</summary>
 (indsæt screenshot her)
-<img width="2559" height="1384" alt="Skærmbillede 2026-10-20 144142" src="https://github.com/user-attachments/assets/304a9a48-e136-487a-b527-b5f051dbdf49" />
+<img width="100%" alt="Skærmbillede 2026-10-20 144142" src="https://github.com/user-attachments/assets/304a9a48-e136-487a-b527-b5f051dbdf49" />
 
 </details>
 
@@ -57,13 +57,13 @@
 <summary>📷 Vis /books-siden</summary>
 (indsæt screenshot her)
 
-<img width="2204" height="524" alt="Skærmbillede 2026-10-20 143338" src="https://github.com/user-attachments/assets/3c0b9514-7ee7-4250-b9b1-b8ae5a749da0" />
+<img width="100%" alt="Skærmbillede 2026-10-20 143338" src="https://github.com/user-attachments/assets/3c0b9514-7ee7-4250-b9b1-b8ae5a749da0" />
 </details>
 
 <details>
 <summary>📷 Vis Insights</summary>
 (indsæt screenshot her)
-<img width="1264" height="956" alt="Skærmbillede 2026-10-20 145011" src="https://github.com/user-attachments/assets/62fa3ebb-19d8-4f25-869c-a746c8f310a5" />
+<img width="100%" alt="Skærmbillede 2026-10-20 145011" src="https://github.com/user-attachments/assets/62fa3ebb-19d8-4f25-869c-a746c8f310a5" />
 
 </details>
 
